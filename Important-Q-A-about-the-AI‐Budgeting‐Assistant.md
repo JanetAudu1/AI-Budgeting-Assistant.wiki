@@ -13,13 +13,13 @@
    **A:** The application uses the **OpenAI API** to send prompts and receive responses from GPT-4, which generates personalized financial advice.
 
 5. **Q: What method is used for parsing and processing bank statements?**  
-   **A:** Bank statements are uploaded as **CSV files** and processed using **Pandas**, a data manipulation library in Python.
+   **A:** Bank statements are uploaded as **CSV files** and processed using **Pandas**, a data manipulation library in Python. The exact function is input_handlers.calculate_expenses()
 
 6. **Q: How does the application handle data validation?**  
-   **A:** Data validation is managed using **Pydantic models** for type checking. Business logic validation is handled within a custom data validation class.
+   **A:** Data validation is managed using **Pydantic models** for type checking. Business logic validation is handled within a custom data_validation class.
 
 7. **Q: What visualization library is used for creating charts?**  
-   **A:** The application uses **Matplotlib** for generating visual charts and graphs of financial data.
+   **A:** The application uses **Matplotlib** in charts.py for generating visual charts and graphs of financial data.
 
 8. **Q: How is user authentication implemented?**  
    **A:** The current implementation does not include user authentication. It is a single-session application without persistent user accounts.
@@ -50,4 +50,4 @@
     **A:** The `generate_income_vs_expenses_chart` function uses Streamlit’s built-in `st.bar_chart` to create a bar chart comparing total income and expenses.
 
 16. **Q: How does FastAPI connect the frontend to the backend?**  
-    **A:** The Streamlit frontend collects user financial data and sends it to the FastAPI backend, which validates the data and generates personalized advice using OpenAI’s GPT-4 model. The advice is streamed back to the frontend in real-time and displayed to the user.
+    **A:** The Streamlit frontend collects user financial data and sends it to the FastAPI backend, which validates the data and generates personalized advice using OpenAI’s GPT-4+ model. The advice is streamed back to the frontend in real-time and displayed to the user.
